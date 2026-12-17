@@ -1,0 +1,2 @@
+Added firewall rules to allow file sharing from VLAN to VLAN through Microsoft SMB port 445. Currently have a path from my Ubuntu desktop on LAN(VLAN) to share, in real time, videos, pictures, and files with a Windows 11 laptop in PhonesLaptops(VLAN)
+
