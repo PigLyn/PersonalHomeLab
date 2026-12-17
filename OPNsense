@@ -1,2 +1,20 @@
-Added firewall rules to allow file sharing from VLAN to VLAN through Microsoft SMB port 445. Currently have a path from my Ubuntu desktop on LAN(VLAN) to share, in real time, videos, pictures, and files with a Windows 11 laptop in PhonesLaptops(VLAN)
+Added firewall rules to allow file sharing with Samba from VLAN to VLAN through Microsoft SMB port 445. Currently have a path from my Ubuntu desktop on LAN(VLAN) to share, in real time, videos, pictures, and files with a Windows 11 laptop in PhonesLaptops(VLAN)
 
+Samba is intentionally disabled on start up but is started with
+sudo systemctl start smbd
+
+while stopped with
+sudo systemctl stop smbd
+
+
+
+
+
+Samba file share config of the shared folder.
+
+[share]
+comment = Samba on Ubuntu
+path = /home/piglyn/share
+read only = no
+browsable = yes
+guest ok = no
